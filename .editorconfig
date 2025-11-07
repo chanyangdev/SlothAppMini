@@ -1,0 +1,5 @@
+root = true
+
+[*.{cs,csproj,resx,config,json,txt}]
+charset = utf-8   # or 'utf-8-bom' if your team prefers BOM
+end_of_line = crlf
